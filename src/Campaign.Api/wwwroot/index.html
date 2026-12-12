@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chiến dịch · NotifyLab</title>
-  <link rel="stylesheet" href="/styles.css?v=admin-audit">
-  <script src="/app.js?v=admin-audit" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=studio-1">
+  <script src="/app.js?v=studio-1" defer></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -22,11 +22,21 @@
     <p id="smtp-mode" class="hint delivery-note" hidden>SMTP thật đang bật. Chiến dịch sẽ gửi thư đến các địa chỉ bạn nhập.</p>
     <section id="campaigns">
       <header class="page-header">
-        <div><h1>Chiến dịch</h1><p>Quản lý các đợt gửi email và kiểm tra kết quả.</p></div>
+        <div><p class="eyebrow">KHÔNG GIAN LÀM VIỆC</p><h1>Chiến dịch của bạn<span class="title-dot">.</span></h1><p>Mỗi thông điệp, một kết nối mới.</p></div>
+        <span class="workspace-tag">NotifyLab <span>Studio</span></span>
       </header>
+      <section class="campaign-hero" aria-label="Tạo chiến dịch mới">
+        <div class="hero-copy"><span class="hero-kicker">GỬI ĐIỀU QUAN TRỌNG</span><h2>Một chiến dịch.<br>Nhiều kết nối.</h2><p>Từ ý tưởng đến hộp thư. Soạn nội dung, chọn người nhận và theo dõi hành trình gửi ngay tại đây.</p><button id="hero-create" class="primary">Tạo chiến dịch mới <span aria-hidden="true">↗</span></button></div>
+        <div class="mail-art" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="floating-star">✦</span><div class="letter"><span></span><i></i><i></i><i></i></div><div class="envelope"><span>✉</span></div><span class="art-label">MAKE IT REACH.</span></div>
+      </section>
+      <div class="dashboard-metrics" aria-label="Tổng hợp các chiến dịch trên trang hiện tại">
+        <div class="metric"><span class="metric-icon" aria-hidden="true">▤</span><div><span>Chiến dịch trên trang</span><strong id="page-count">—</strong></div></div>
+        <div class="metric"><span class="metric-icon peach" aria-hidden="true">↗</span><div><span>Người nhận trên trang</span><strong id="page-recipients">—</strong></div></div>
+        <div class="metric"><span class="metric-icon violet" aria-hidden="true">✓</span><div><span>Đã gửi trên trang</span><strong id="page-sent">—</strong></div></div>
+      </div>
       <div class="panel">
         <div class="toolbar">
-          <h2>Tất cả chiến dịch</h2>
+          <div><h2>Danh sách chiến dịch</h2><p class="hint">Nội dung, tiến độ và kết quả — trong một góc nhìn.</p></div>
           <button id="refresh" class="secondary">Làm mới</button>
         </div>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng chiến dịch">

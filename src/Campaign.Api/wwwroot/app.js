@@ -52,6 +52,9 @@ function emptyRow(message) {
 }
 
 function renderCampaigns(campaigns) {
+    $("page-count").textContent = campaigns.length.toLocaleString("vi-VN");
+    $("page-recipients").textContent = campaigns.reduce((sum, item) => sum + item.total, 0).toLocaleString("vi-VN");
+    $("page-sent").textContent = campaigns.reduce((sum, item) => sum + item.sent, 0).toLocaleString("vi-VN");
     const list = $("campaign-list"); list.replaceChildren();
     if (!campaigns.length) list.append(emptyRow("Chưa có chiến dịch ở trang này."));
     for (const campaign of campaigns) {
@@ -68,6 +71,8 @@ function renderCampaigns(campaigns) {
       list.append(row);
     }
 }
+
+$("hero-create").addEventListener("click", () => $("open-create").click());
 
 async function openCampaign(id) {
   state.selected = id;

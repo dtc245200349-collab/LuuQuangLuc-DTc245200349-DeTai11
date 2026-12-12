@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Đăng nhập · NotifyLab</title>
-  <link rel="stylesheet" href="/styles.css?v=admin-audit">
+  <link rel="stylesheet" href="/styles.css?v=studio-1">
   <script src="/login.js?v=admin-audit" defer></script>
 </head>
 <body class="login-page">
+  <section class="login-intro" aria-label="NotifyLab"><p class="eyebrow">NOTIFYLAB STUDIO</p><h2>Thông điệp hay.<br><span>Kết nối tốt.</span></h2><p>Một nơi để tạo chiến dịch, gửi thông báo và theo dõi từng kết quả.</p><div class="login-stamp" aria-hidden="true">✉<span>ĐƯA THÔNG ĐIỆP<br>ĐẾN ĐÚNG NƠI.</span></div></section>
   <main class="panel login-panel">
     <div class="wordmark"><span class="mark" aria-hidden="true">✉</span>NotifyLab</div>
     <h1>Đăng nhập quản trị</h1>
+    <p class="login-subtitle">Chào mừng trở lại. Chiến dịch tiếp theo đang chờ bạn.</p>
     <form id="login-form" method="post" action="/auth/login">
       <label for="username">Tên đăng nhập</label>
       <input id="username" name="username" autocomplete="username" required maxlength="120" autofocus>
