@@ -1,0 +1,36 @@
+@base = http://localhost:5080
+@campaignId = REPLACE_WITH_CREATED_CAMPAIGN_ID
+
+### Database readiness
+GET {{base}}/health/ready
+
+### Login; REST Client must retain the returned session cookie
+POST {{base}}/auth/login
+Content-Type: application/json
+X-NotifyLab-Request: 1
+
+{"username":"admin","password":"notifylab_demo_admin"}
+
+### Create draft; example.test recipients are for Mailpit only
+POST {{base}}/campaigns
+Content-Type: application/json
+X-NotifyLab-Request: 1
+
+{"name":"Bao ve de tai 11","subject":"Thong bao lich hoc","body":"Lich hoc tuan moi da duoc cap nhat.","recipients":["an@example.test","retry+binh@example.test","fail+chi@example.test"]}
+
+### List
+GET {{base}}/campaigns
+
+### Detail: replace campaignId above with the returned id
+GET {{base}}/campaigns/{{campaignId}}
+
+### Dispatch jobs (asynchronous)
+POST {{base}}/campaigns/{{campaignId}}/start
+X-NotifyLab-Request: 1
+
+### Delivery details
+GET {{base}}/campaigns/{{campaignId}}/deliveries
+
+### Retry failed deliveries only
+POST {{base}}/campaigns/{{campaignId}}/retry-failed
+X-NotifyLab-Request: 1

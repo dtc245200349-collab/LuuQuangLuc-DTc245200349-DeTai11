@@ -203,7 +203,7 @@ Compose khai báo `campaign-api`, `notification-worker`, `rabbitmq`, `postgres` 
 | Kiểm tra tổng trạng thái | Total bằng Pending + Sent + Failed |
 | Tạo lại container với volume giữ nguyên | Dữ liệu vẫn tồn tại và xử lý có thể tiếp tục |
 
-Các dòng trên là kế hoạch kiểm thử, chưa phải kết quả đã chạy. Khi hoàn thiện báo cáo cần bổ sung số liệu đo, ảnh minh họa và log thực tế. Thử hiệu năng với cùng dữ liệu, cùng môi trường, so sánh một và hai Worker; không mặc định hai Worker nhanh gấp đôi.
+Bảng trên mô tả kịch bản và tiêu chí chấp nhận. Kết quả chạy thực tế được ghi riêng trong docs/KIEM-THU.md; không suy diễn số liệu hiệu năng từ tiêu chí thiết kế. Thử hiệu năng với cùng dữ liệu, cùng môi trường, so sánh một và hai Worker; không mặc định hai Worker nhanh gấp đôi.
 
 ## 11. Đoạn giải thích lựa chọn dùng khi bảo vệ
 

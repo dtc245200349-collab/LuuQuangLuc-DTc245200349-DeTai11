@@ -4,6 +4,10 @@ Bài tập lớn đề tài 11, học phần **Phát triển ứng dụng phân 
 
 **Stack:** C# / .NET 10, ASP.NET Core Minimal API, PostgreSQL 17, RabbitMQ 4.1, SMTP Mailpit, Docker Compose. Web Client dùng HTML/CSS/JavaScript thuần, được API phục vụ tĩnh.
 
+**Sinh viên:** Lưu Quang Lực — dtc245200349, CNTT K23E.
+
+Hồ sơ dự án: [báo cáo kỹ thuật](docs/BAO-CAO.md), [đối chiếu yêu cầu và kịch bản bảo vệ](docs/DOI-CHIEU-YEU-CAU.md), [lựa chọn MEP](PHAN-TICH-VA-LUA-CHON-MEP.md), [kết quả kiểm thử](docs/KIEM-THU.md). Tệp [requests.http](requests.http) dùng để thử API bằng REST Client trong VS Code.
+
 ![Giao diện NotifyLab](docs/images/dashboard-desktop.png)
 
 ## Chạy nhanh

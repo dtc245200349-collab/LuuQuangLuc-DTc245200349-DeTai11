@@ -4,7 +4,9 @@
 
 **Học phần:** Phát triển ứng dụng phân tán.
 
-**Sinh viên / MSSV / lớp / giảng viên:** bổ sung thông tin thật trước khi nộp.
+**Sinh viên:** Lưu Quang Lực. **MSSV:** dtc245200349.
+
+**Lớp:** CNTT K23E. **Giảng viên:** TS. Dương Thu Mây.
 
 ## 1. Bài toán và mục tiêu
 
@@ -120,4 +122,4 @@ Các hướng phát triển: quản lý nhiều tài khoản và vai trò, hạn
 
 Mở giao diện và RabbitMQ Management; tạo một chiến dịch có địa chỉ thường, retry+ và fail+; chỉ ra hai WorkerId trong lịch sử. Dừng Worker, tạo chiến dịch rồi quan sát queue; bật lại để xử lý. Dừng broker trong lúc tạo chiến dịch và giải thích vai trò Outbox. Trình bày rõ HTTP 202 khác kết quả Sent, polling khác push và work queue khác publish–subscribe.
 
-Điền thông tin sinh viên, thêm ảnh minh họa từ lần chạy của chính nhóm, ghi commit/tag dùng bảo vệ và bảo đảm mã trên máy trùng repository GitHub.
+Khi nộp, ghi commit/tag dùng bảo vệ và bảo đảm mã trên máy trùng repository GitHub. Dùng kết quả kiểm thử có ngày chạy trong KIEM-THU.md; chỉ bổ sung ảnh minh họa từ hệ thống thật, không coi ảnh cũ là kết quả của phiên bản mới.

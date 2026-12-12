@@ -65,3 +65,13 @@ Kiểm tra bằng Microsoft Edge chạy headless qua Playwright:
 - CI được cung cấp nhưng chỉ có kết quả GitHub sau khi repository được push.
 
 Khi bạn sửa mã hoặc thay dependency, chạy lại các lệnh trong README và cập nhật tài liệu này bằng kết quả thật.
+
+## Rà soát hoàn thiện ngày 12/12/2026
+
+- Build Release: thành công, 0 cảnh báo, 0 lỗi; 11/11 kiểm tra nghiệp vụ đạt.
+- Tạo bộ Docker riêng `notifylab-review`, API 15080, RabbitMQ Management 15674, Mailpit 18025, hai Worker, PostgreSQL và Audit. Cấu hình demo dùng Mailpit; không gửi SMTP thật trong lần rà soát này.
+- Chạy `scripts/integration.py --url http://localhost:15080 --rabbit-url http://localhost:15674 --faults`: **ALL INTEGRATION CHECKS PASSED**.
+- Chiến dịch kiểm thử: `4233da1d-f5bb-4576-8de9-af27b7277314`; 32 người nhận sau loại trùng; 31 Sent, 1 Failed. Lỗi tạm thời thành công sau 3 lần thử; lỗi vĩnh viễn không tự thử lại.
+- Đạt: đăng nhập/phân quyền, chống yêu cầu POST thiếu header, start đồng thời không nhân đôi, hai WorkerId độc lập, retry thủ công không gửi lại Sent, giữ lịch sử, thông điệp trùng không thêm lần gửi, JSON lỗi vào DLQ, audit chống trùng.
+- Đạt: Audit dừng vẫn gửi mail; bật lại bắt kịp sự kiện; Worker dừng giữ Pending; RabbitMQ restart giữ job; Worker bật lại xử lý hết; broker tắt API vẫn lưu công việc; Outbox phát tiếp sau phục hồi; PostgreSQL restart giữ trạng thái; đăng xuất hủy phiên.
+- [Log PASS của lần chạy](evidence/integration-2026-12-12.txt). Chưa chạy lại toàn bộ giao diện bằng trình duyệt, chưa đo tải 5.000 địa chỉ và chưa tuyên bố HA/exactly-once. Các ảnh giao diện cũ không phải ảnh của lần kiểm thử này.

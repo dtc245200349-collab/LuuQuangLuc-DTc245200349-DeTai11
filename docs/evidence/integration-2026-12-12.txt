@@ -1,0 +1,36 @@
+PASS: Guest navigation from / reaches the login form
+PASS: Guest navigation from /index.html reaches the login form
+PASS: Anonymous users cannot list campaigns (expected 401, got 401)
+PASS: Anonymous users cannot create campaigns (expected 401, got 401)
+PASS: Invalid password is rejected (expected 401, got 401)
+PASS: Admin signs in with a session cookie
+PASS: Admin navigation loads the dashboard
+PASS: Unsafe request requires the same-origin header (expected 403, got 403)
+PASS: Demo checks use Mailpit with deterministic failures
+PASS: Invalid email returns 400
+PASS: Duplicate recipient removed
+PASS: Concurrent start is idempotent; 31 sent and 1 failed
+PASS: Temporary failure retries exactly three times
+PASS: Permanent failure does not auto-retry
+PASS: Audit data is restricted to logged-in admins (expected 401, got 401)
+PASS: Independent subscriber records sent, failed and retried attempts
+PASS: Existing audit event was replayed to its subscriber
+PASS: Replayed audit event is recorded only once
+PASS: At least two independent Workers process jobs
+PASS: Manual retry only queues failed delivery
+PASS: Manual retry does not resend successful deliveries
+PASS: Manual retry retains attempt history
+PASS: Duplicate sent job routed for redelivery test
+PASS: Duplicate sent job creates no new send attempt
+PASS: Malformed message isolated in dead-letter queue
+PASS: Email sending continues while Audit is stopped
+PASS: Audit view stays empty while its subscriber is stopped
+PASS: Audit subscriber catches up from its durable queue
+PASS: Work remains pending while Workers are stopped
+PASS: Durable messages survive broker restart
+PASS: Workers drain retained jobs after restart
+PASS: API accepts and persists work while broker is offline
+PASS: Outbox publishes after broker recovery
+PASS: Campaign state survives PostgreSQL restart
+PASS: Sign-out removes the session (expected 401, got 401)
+ALL INTEGRATION CHECKS PASSED. Campaign: 4233da1d-f5bb-4576-8de9-af27b7277314
