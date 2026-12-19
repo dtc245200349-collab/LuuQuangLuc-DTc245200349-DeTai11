@@ -1,0 +1,23 @@
+{
+  "start": 202,
+  "offline": {
+    "id": "0202d69b-c280-41fc-ac15-9d0bcf78d657",
+    "name": "Worker recovery",
+    "started": true,
+    "total": 2,
+    "pending": 2,
+    "sent": 0,
+    "failed": 0
+  },
+  "repeat": 409,
+  "mailpit": 5,
+  "online": {
+    "id": "0202d69b-c280-41fc-ac15-9d0bcf78d657",
+    "name": "Worker recovery",
+    "started": true,
+    "total": 2,
+    "pending": 0,
+    "sent": 2,
+    "failed": 0
+  }
+}

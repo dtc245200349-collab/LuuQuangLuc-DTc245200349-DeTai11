@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Api/Api.csproj" />
+  <Project Path="Client/Client.csproj" />
+  <Project Path="Policy/Policy.csproj" />
+  <Project Path="Worker/Worker.csproj" />
+</Solution>

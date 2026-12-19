@@ -1,0 +1,5 @@
+syntax = "proto3";
+option csharp_namespace = "Notify";
+service Policy { rpc Check (Content) returns (Decision); }
+message Content { string subject = 1; string body = 2; }
+message Decision { bool allowed = 1; string reason = 2; }
