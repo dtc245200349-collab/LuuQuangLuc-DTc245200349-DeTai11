@@ -1,0 +1,7 @@
+POST Created
+/campaigns/d2678942-b7b1-4b47-9be3-6fa751ac3ef3
+start {"id":"d2678942-b7b1-4b47-9be3-6fa751ac3ef3","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":2,"failed":1}
+retry-failed {"id":"d2678942-b7b1-4b47-9be3-6fa751ac3ef3","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":3,"failed":0}
+[{"id":"ca1dfe10-87ca-4f90-834e-a4b26774f966","email":"an@example.test","status":"Sent","attempts":1,"worker":"Simulator","error":null}, 
+ {"id":"632e19b5-9a4b-4cc5-a46f-b16e6baba304","email":"binh@example.test","status":"Sent","attempts":1,"worker":"Simulator","error":null}, 
+ {"id":"bc900e22-1eab-44ba-9749-6045d5bb6195","email":"retry+chi@example.test","status":"Sent","attempts":2,"worker":"Simulator","error":null}]
