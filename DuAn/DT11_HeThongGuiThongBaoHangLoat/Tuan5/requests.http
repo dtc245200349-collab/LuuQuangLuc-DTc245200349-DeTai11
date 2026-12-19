@@ -1,0 +1,26 @@
+@base = http://localhost:18105
+@id = {{create.response.body.$.id}}
+### 201
+# @name create
+POST {{base}}/campaigns
+Content-Type: application/json
+
+{"name": "Lịch thi", "subject": "Lịch thi học kỳ", "body": "Phòng 301, 8 giờ thứ Hai.", "recipients": ["an@example.test", "binh@example.test", "AN@example.test", "retry+chi@example.test"]}
+
+###
+GET {{base}}/campaigns
+###
+GET {{base}}/campaigns/{{id}}
+###
+POST {{base}}/campaigns/{{id}}/start
+###
+GET {{base}}/campaigns/{{id}}/deliveries
+###
+POST {{base}}/campaigns/{{id}}/retry-failed
+###
+GET {{base}}/campaigns/00000000-0000-0000-0000-000000000000
+###
+POST {{base}}/graphql
+Content-Type: application/json
+
+{"query":"{ campaigns { name total sent failed } }"}
