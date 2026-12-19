@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: local_lab
+    volumes:
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+  api:
+    build:
+      context: .
+      dockerfile: Api/Dockerfile
+    ports: ["127.0.0.1:18103:8080"]
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      DB: Host=db;Username=postgres;Password=local_lab
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  data:

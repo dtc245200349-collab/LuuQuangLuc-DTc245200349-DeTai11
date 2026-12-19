@@ -1,0 +1,11 @@
+POST Created
+/campaigns/a740af04-1650-41b3-87df-96a43dc08c32
+SignalR {"id":"a740af04-1650-41b3-87df-96a43dc08c32","name":"Lịch thi","started":true,"total":3,"pending":2,"sent":1,"failed":0}
+SignalR {"id":"a740af04-1650-41b3-87df-96a43dc08c32","name":"Lịch thi","started":true,"total":3,"pending":1,"sent":2,"failed":0}
+SignalR {"id":"a740af04-1650-41b3-87df-96a43dc08c32","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":2,"failed":1}
+start {"id":"a740af04-1650-41b3-87df-96a43dc08c32","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":2,"failed":1}
+SignalR {"id":"a740af04-1650-41b3-87df-96a43dc08c32","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":3,"failed":0}
+retry-failed {"id":"a740af04-1650-41b3-87df-96a43dc08c32","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":3,"failed":0}
+[{"id":"72f7950b-6615-4fde-9082-faf4bc9dece3","email":"an@example.test","status":"Sent","attempts":1,"worker":"Simulator","error":null}, 
+ {"id":"e087b114-19f1-4a73-8ca6-f3adaf9e4567","email":"binh@example.test","status":"Sent","attempts":1,"worker":"Simulator","error":null}, 
+ {"id":"dc9b5d1a-5e8d-4420-87b9-2656c1f05090","email":"retry+chi@example.test","status":"Sent","attempts":2,"worker":"Simulator","error":null}]
