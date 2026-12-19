@@ -1,0 +1,14 @@
+POST Created
+/campaigns/6457032e-3a6d-429c-8bd2-ae01bf3a5beb
+SignalR {"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","name":"Lịch thi","started":true,"total":3,"pending":2,"sent":1,"failed":0}
+SignalR {"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","name":"Lịch thi","started":true,"total":3,"pending":1,"sent":2,"failed":0}
+SignalR {"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":2,"failed":1}
+start {"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":2,"failed":1}
+SignalR {"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":3,"failed":0}
+retry-failed {"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","name":"Lịch thi","started":true,"total":3,"pending":0,"sent":3,"failed":0}
+[{"id":"33ed88d0-6995-4e7f-9a7a-865280609cf2","email":"an@example.test","status":"Sent","attempts":1,"worker":"Simulator","error":null}, 
+ {"id":"318f898f-a617-43b6-ae22-f753140a04fa","email":"binh@example.test","status":"Sent","attempts":1,"worker":"Simulator","error":null}, 
+ {"id":"ec498d51-b8e1-4509-a05c-b0cc213c0ae3","email":"retry+chi@example.test","status":"Sent","attempts":2,"worker":"Simulator","error":null}]
+GraphQL {"data":{"campaigns":[{"name":"L\u1ECBch thi"}]}}
+GraphQL {"data":{"campaigns":[{"id":"6457032e-3a6d-429c-8bd2-ae01bf3a5beb","total":3,"sent":3,"failed":0}]}}
+GraphQL {"errors":[{"message":"Cannot query field \u0027unknown\u0027 on type \u0027Summary\u0027.","locations":[{"line":1,"column":15}],"extensions":{"code":"FIELDS_ON_CORRECT_TYPE","codes":["FIELDS_ON_CORRECT_TYPE"],"number":"5.3.1"}}]}
